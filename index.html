@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/2ea4283d03.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Pokédex AI</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">🔴</span>
+                <span class="logo-text">Pokédex AI</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <span class="nav-icon">📋</span>
+                        <a href="#">Pokédex</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-icon">🧭</span>
+                        <a href="#">Explorar</a>
+                    </li>
+                    <li class="nav-item active">
+                        <span class="nav-icon">🔥</span>
+                        <a href="#">Por Tipo</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-icon">📊</span>
+                        <a href="#">Comparar</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-icon">👥</span>
+                        <a href="#">Times</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-icon">❤️</span>
+                        <a href="#">Favoritos</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-icon">📜</span>
+                        <a href="#">Histórico</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-icon">🏆</span>
+                        <a href="#">Modo Competitivo</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-icon">🤖</span>
+                        <a href="#">IA Assistente</a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="user-profile">
+                <div class="profile-img">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Ash" alt="Avatar">
+                </div>
+                <div class="profile-info">
+                    <span class="profile-name">Ash Ketchum</span>
+                    <span class="profile-level">Nível 100</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="search-bar">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Buscar Pokémon por nome ou ID...">
+                    <span class="shortcut">CTRL K</span>
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+                <section class="pokemon-detail">
+                    <div class="pokemon-header">
+                        <div class="pokemon-title">
+                            <h1>Charizard</h1>
+                            <span class="pokemon-number">#006</span>
+                            <span class="favorite-star">⭐</span>
+                        </div>
+                        <div class="pokemon-types">
+                            <span class="type type-fire">Fogo</span>
+                            <span class="type type-flying">Voador</span>
+                        </div>
+                    </div>
+
+                    <p class="pokemon-description">
+                        Cospe fogo que derrete rochas. Pode causar incêndios florestais soltando chamas.
+                    </p>
+
+                    <div class="pokemon-attributes">
+                        <div class="attribute">
+                            <span class="attribute-label">Altura</span>
+                            <span class="attribute-value">1.7m</span>
+                        </div>
+                        <div class="attribute">
+                            <span class="attribute-label">Peso</span>
+                            <span class="attribute-value">90.5kg</span>
+                        </div>
+                        <div class="attribute">
+                            <span class="attribute-label">Categoria</span>
+                            <span class="attribute-value">Chama</span>
+                        </div>
+                        <div class="attribute">
+                            <span class="attribute-label">Habilidade</span>
+                            <span class="attribute-value">Brasas</span>
+                        </div>
+                    </div>
+
+                    <div class="evolution-chain">
+                        <div class="evolution-item">
+                            <div class="evolution-img">🔥</div>
+                            <span>Charmander</span>
+                        </div>
+                        <span class="evolution-arrow">→</span>
+                        <div class="evolution-item">
+                            <div class="evolution-img">🔥</div>
+                            <span>Charmeleon</span>
+                        </div>
+                        <span class="evolution-arrow">→</span>
+                        <div class="evolution-item active">
+                            <div class="evolution-img">🔥</div>
+                            <span>Charizard</span>
+                        </div>
+                    </div>
+
+                    <div class="tabs">
+                        <button class="tab active">Sobre</button>
+                        <button class="tab">Estatísticas</button>
+                        <button class="tab">Movimentos</button>
+                        <button class="tab">Evoluções</button>
+                        <button class="tab">Sprites</button>
+                        <button class="tab">Modo Competitivo</button>
+                    </div>
+
+                    <div class="pokemon-image-large">
+                        <div class="pokemon-sprite">🐉</div>
+                    </div>
+
+                    <div class="stats-section">
+                        <h3>Estatísticas Base</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-label">HP</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" style="width: 78%"></div>
+                                </div>
+                                <span class="stat-value">78</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Ataque</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" style="width: 84%"></div>
+                                </div>
+                                <span class="stat-value">84</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Defesa</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" style="width: 78%"></div>
+                                </div>
+                                <span class="stat-value">78</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">At. Especial</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" style="width: 109%"></div>
+                                </div>
+                                <span class="stat-value">109</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Def. Especial</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" style="width: 85%"></div>
+                                </div>
+                                <span class="stat-value">85</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Velocidade</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" style="width: 100%"></div>
+                                </div>
+                                <span class="stat-value">100</span>
+                            </div>
+                            <div class="stat-item total">
+                                <span class="stat-label">Total</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill total-fill" style="width: 89%"></div>
+                                </div>
+                                <span class="stat-value">534</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="moves-section">
+                        <h3>Movimentos Principais</h3>
+                        <div class="moves-grid">
+                            <div class="move-item">
+                                <span class="move-name">Lança-chamas</span>
+                                <span class="move-type type-fire">Fogo</span>
+                                <span class="move-power">90</span>
+                            </div>
+                            <div class="move-item">
+                                <span class="move-name">Rajada de Fogo</span>
+                                <span class="move-type type-fire">Fogo</span>
+                                <span class="move-power">110</span>
+                            </div>
+                            <div class="move-item">
+                                <span class="move-name">Asa de Aço</span>
+                                <span class="move-type type-steel">Aço</span>
+                                <span class="move-power">70</span>
+                            </div>
+                            <div class="move-item">
+                                <span class="move-name">Soco de Fogo</span>
+                                <span class="move-type type-fire">Fogo</span>
+                                <span class="move-power">75</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="abilities-section">
+                        <h3>Habilidades</h3>
+                        <div class="abilities-grid">
+                            <div class="ability-item">
+                                <span class="ability-name">Brasas</span>
+                                <p class="ability-desc">Aumenta o poder de movimentos do tipo Fogo em 50% quando o HP do Pokémon está abaixo de 1/3.</p>
+                            </div>
+                            <div class="ability-item">
+                                <span class="ability-name">Poder Solar</span>
+                                <p class="ability-desc">Aumenta o poder de movimentos do tipo Fogo em 50% quando o tempo está ensolarado.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="type-interactions">
+                        <div class="interaction-section">
+                            <h4>Fraquezas</h4>
+                            <div class="interaction-grid">
+                                <span class="interaction-badge x4">Elétrico x4</span>
+                                <span class="interaction-badge x2">Água x2</span>
+                                <span class="interaction-badge x2">Pedra x2</span>
+                            </div>
+                        </div>
+                        <div class="interaction-section">
+                            <h4>Resistências</h4>
+                            <div class="interaction-grid">
+                                <span class="interaction-badge half">Fogo ½</span>
+                                <span class="interaction-badge half">Grama ½</span>
+                                <span class="interaction-badge half">Inseto ½</span>
+                                <span class="interaction-badge half">Aço ½</span>
+                                <span class="interaction-badge quarter">Fada ¼</span>
+                            </div>
+                        </div>
+                        <div class="interaction-section">
+                            <h4>Imunidades</h4>
+                            <div class="interaction-grid">
+                                <span class="interaction-badge immune">Terra 🛡️</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="type-explorer">
+                    <div class="explorer-header">
+                        <h2>Explorar por Tipo</h2>
+                        <p>Descubra Pokémon filtrando por seus tipos</p>
+                        <div class="explorer-search">
+                            <span class="search-icon">🔍</span>
+                            <input type="text" placeholder="Buscar neste tipo...">
+                            <button class="clear-btn">Limpar</button>
+                        </div>
+                    </div>
+
+                    <div class="type-filters">
+                        <button class="type-filter active">Todos</button>
+                        <button class="type-filter">Normal</button>
+                        <button class="type-filter">Fogo</button>
+                        <button class="type-filter">Água</button>
+                        <button class="type-filter active">Elétrico</button>
+                        <button class="type-filter">Gelo</button>
+                        <button class="type-filter">Voador</button>
+                        <button class="type-filter">Planta</button>
+                        <button class="type-filter">Inseto</button>
+                        <button class="type-filter">Pedra</button>
+                        <button class="type-filter">Fantasma</button>
+                        <button class="type-filter">Dragão</button>
+                        <button class="type-filter">Sombrio</button>
+                        <button class="type-filter">Aço</button>
+                        <button class="type-filter">Fada</button>
+                    </div>
+
+                    <h3 class="section-title">Pokémon do tipo Elétrico</h3>
+                    <div class="pokemon-grid">
+                        <div class="pokemon-card">
+                            <div class="card-img">⚡</div>
+                            <span class="card-number">#025</span>
+                            <span class="card-name">Pikachu</span>
+                        </div>
+                        <div class="pokemon-card">
+                            <div class="card-img">⚡</div>
+                            <span class="card-number">#026</span>
+                            <span class="card-name">Raichu</span>
+                        </div>
+                        <div class="pokemon-card">
+                            <div class="card-img">🔩</div>
+                            <span class="card-number">#081</span>
+                            <span class="card-name">Magnemite</span>
+                        </div>
+                        <div class="pokemon-card">
+                            <div class="card-img">⚡</div>
+                            <span class="card-number">#135</span>
+                            <span class="card-name">Jolteon</span>
+                        </div>
+                        <div class="pokemon-card">
+                            <div class="card-img">⚡</div>
+                            <span class="card-number">#125</span>
+                            <span class="card-name">Electabuzz</span>
+                        </div>
+                        <div class="pokemon-card">
+                            <div class="card-img">⚡</div>
+                            <span class="card-number">#466</span>
+                            <span class="card-name">Electivire</span>
+                        </div>
+                        <div class="pokemon-card">
+                            <div class="card-img">⚡</div>
+                            <span class="card-number">#403</span>
+                            <span class="card-name">Shinx</span>
+                        </div>
+                        <div class="pokemon-card">
+                            <div class="card-img">⚡</div>
+                            <span class="card-number">#404</span>
+                            <span class="card-name">Luxio</span>
+                        </div>
+                        <div class="pokemon-card">
+                            <div class="card-img">⚡</div>
+                            <span class="card-number">#405</span>
+                            <span class="card-name">Luxray</span>
+                        </div>
+                        <div class="pokemon-card">
+                            <div class="card-img">🦓</div>
+                            <span class="card-number">#522</span>
+                            <span class="card-name">Zebstrika</span>
+                        </div>
+                        <div class="pokemon-card">
+                            <div class="card-img">🐿️</div>
+                            <span class="card-number">#587</span>
+                            <span class="card-name">Emolga</span>
+                        </div>
+                        <div class="pokemon-card">
+                            <div class="card-img">⚡</div>
+                            <span class="card-number">#602</span>
+                            <span class="card-name">Tynamo</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="compare-section">
+                    <div class="compare-header">
+                        <h2>Comparar Pokémon</h2>
+                        <p>Veja as estatísticas lado a lado</p>
+                        <button class="clear-btn">Limpar comparação</button>
+                    </div>
+
+                    <div class="comparison-grid">
+                        <div class="compare-card">
+                            <div class="compare-img">⚡</div>
+                            <h3>Pikachu</h3>
+                            <span class="compare-number">#025</span>
+                            <div class="compare-stats">
+                                <div class="compare-stat">
+                                    <span>HP</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 35%"></div>
+                                    </div>
+                                    <span>35</span>
+                                </div>
+                                <div class="compare-stat">
+                                    <span>Ataque</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 55%"></div>
+                                    </div>
+                                    <span>55</span>
+                                </div>
+                                <div class="compare-stat">
+                                    <span>Defesa</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 40%"></div>
+                                    </div>
+                                    <span>40</span>
+                                </div>
+                                <div class="compare-stat">
+                                    <span>At. Esp</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 50%"></div>
+                                    </div>
+                                    <span>50</span>
+                                </div>
+                                <div class="compare-stat">
+                                    <span>Def. Esp</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 50%"></div>
+                                    </div>
+                                    <span>50</span>
+                                </div>
+                                <div class="compare-stat">
+                                    <span>Velocidade</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 90%"></div>
+                                    </div>
+                                    <span>90</span>
+                                </div>
+                                <div class="compare-stat total">
+                                    <span>Total</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill total-fill" style="width: 48%"></div>
+                                    </div>
+                                    <span>320</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="compare-card">
+                            <div class="compare-img">⚡</div>
+                            <h3>Raichu</h3>
+                            <span class="compare-number">#026</span>
+                            <div class="compare-stats">
+                                <div class="compare-stat">
+                                    <span>HP</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 60%"></div>
+                                    </div>
+                                    <span>60</span>
+                                </div>
+                                <div class="compare-stat">
+                                    <span>Ataque</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 90%"></div>
+                                    </div>
+                                    <span>90</span>
+                                </div>
+                                <div class="compare-stat">
+                                    <span>Defesa</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 55%"></div>
+                                    </div>
+                                    <span>55</span>
+                                </div>
+                                <div class="compare-stat">
+                                    <span>At. Esp</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 90%"></div>
+                                    </div>
+                                    <span>90</span>
+                                </div>
+                                <div class="compare-stat">
+                                    <span>Def. Esp</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 80%"></div>
+                                    </div>
+                                    <span>80</span>
+                                </div>
+                                <div class="compare-stat">
+                                    <span>Velocidade</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill" style="width: 110%"></div>
+                                    </div>
+                                    <span>110</span>
+                                </div>
+                                <div class="compare-stat total">
+                                    <span>Total</span>
+                                    <div class="compare-bar">
+                                        <div class="compare-fill total-fill" style="width: 72%"></div>
+                                    </div>
+                                    <span>485</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="comparison-analysis">
+                        <h4>Análise da Comparação</h4>
+                        <p>Raichu é significativamente mais forte que Pikachu em todas as estatísticas, com um total de 485 contra 320. A maior diferença está no Ataque Especial e Defesa Especial, onde Raichu tem 40 pontos a mais em cada. Raichu também é mais rápido, com 110 de velocidade contra 90 de Pikachu.</p>
+                    </div>
+                </section>
+
+                <section class="team-section">
+                    <div class="team-header">
+                        <h2>Meu Time</h2>
+                        <button class="analyze-btn">Analisar Time</button>
+                    </div>
+                    <div class="team-list">
+                        <div class="team-item">
+                            <div class="team-img">🐉</div>
+                            <div class="team-info">
+                                <span class="team-name">Charizard</span>
+                                <span class="team-level">Nível 78</span>
+                            </div>
+                        </div>
+                        <div class="team-item">
+                            <div class="team-img">🦈</div>
+                            <div class="team-info">
+                                <span class="team-name">Garchomp</span>
+                                <span class="team-level">Nível 82</span>
+                            </div>
+                        </div>
+                        <div class="team-item">
+                            <div class="team-img">🌀</div>
+                            <div class="team-info">
+                                <span class="team-name">Rotom-Wash</span>
+                                <span class="team-level">Nível 75</span>
+                            </div>
+                        </div>
+                        <div class="team-item">
+                            <div class="team-img">🧚</div>
+                            <div class="team-info">
+                                <span class="team-name">Gardevoir</span>
+                                <span class="team-level">Nível 80</span>
+                            </div>
+                        </div>
+                        <div class="team-item">
+                            <div class="team-img">🐲</div>
+                            <div class="team-info">
+                                <span class="team-name">Dragonite</span>
+                                <span class="team-level">Nível 76</span>
+                            </div>
+                        </div>
+                        <div class="team-item">
+                            <div class="team-img">🥋</div>
+                            <div class="team-info">
+                                <span class="team-name">Lucario</span>
+                                <span class="team-level">Nível 79</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
